@@ -1,0 +1,4 @@
+.venv/
+tessdata/
+out/
+__pycache__/
